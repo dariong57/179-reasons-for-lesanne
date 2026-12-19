@@ -1,0 +1,506 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>179 Reasons I Love You ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg, #fff0f5, #ffe0eb, #fff);
+  color: #783c57;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+h1 {
+  color: #c04476;
+  font-size: clamp(38px, 8vw, 65px);
+  margin: 20px 0;
+}
+
+h2 {
+  color: #bd4779;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+p {
+  line-height: 1.8;
+}
+
+.heart {
+  font-size: 55px;
+  animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.2); }
+}
+
+button {
+  background: #c04476;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  margin: 12px 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  background: #9d315d;
+  transform: scale(1.05);
+}
+
+section {
+  padding: 65px 20px;
+  max-width: 750px;
+  margin: auto;
+}
+
+.letter, .reason-card {
+  background: white;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px #c0447620;
+  margin-top: 25px;
+}
+
+.letter {
+  text-align: left;
+  font-size: 17px;
+}
+
+.letter p {
+  margin-bottom: 18px;
+}
+
+.reason-card {
+  min-height: 190px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  color: #bd4779;
+  padding: 35px;
+}
+
+.counter {
+  margin: 20px;
+  color: #a65a7c;
+}
+
+.progress {
+  height: 7px;
+  background: #f5cbdc;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #c04476;
+  transition: width .3s;
+}
+
+.final {
+  background: linear-gradient(135deg, #ffe0eb, #fff);
+  border-radius: 25px;
+  padding: 40px 25px;
+}
+
+footer {
+  padding: 35px;
+  font-size: 13px;
+  color: #a65a7c;
+}
+
+.floating {
+  position: fixed;
+  bottom: -30px;
+  animation: floatUp 10s linear infinite;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="heart">❤️</div>
+  <p>A LITTLE SOMETHING JUST FOR YOU</p>
+
+  <h1>179 Reasons<br>
+  <i>I Love You</i></h1>
+
+  <h2>For My Beautiful Lesanne</h2>
+
+  <p>
+    179 days, countless memories,<br>
+    and a million reasons to choose you.
+  </p>
+
+  <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+    Open Your Surprise ❤️
+  </button>
+</div>
+
+<section id="letter">
+  <h2>A Letter For My Baby 💌</h2>
+
+  <div class="letter">
+    <p>My baby,</p>
+
+    <p>
+      We've shared 179 days together, and every single day
+      has given me another reason to be grateful that you're
+      in my life.
+    </p>
+
+    <p>
+      Sometimes saying I love you doesn't feel like enough
+      to explain everything I feel for you. It's not just the
+      big moments I love. It's the little things, your smile,
+      your laugh, our conversations, and all the ordinary
+      moments that become special because they're with you.
+    </p>
+
+    <p>
+      I can't wait for all the memories still waiting for us,
+      all the things we'll experience, and the future we keep
+      dreaming about.
+    </p>
+
+    <p>
+      I choose you, my baby. I hope these 179 reasons remind
+      you just how loved you are.
+    </p>
+
+    <p>
+      All my love,<br>
+      <i>Your person ❤️</i>
+    </p>
+  </div>
+</section>
+
+<section id="reasons">
+  <h2>179 Reasons Why I Love You ❤️</h2>
+
+  <p>One reason for every day we've been together.</p>
+
+  <div class="counter" id="counter">Reason 1 of 179</div>
+
+  <div class="progress">
+    <div class="progress-bar" id="progress"></div>
+  </div>
+
+  <div class="reason-card">
+    <p id="reason"></p>
+  </div>
+
+  <button onclick="previousReason()">← Previous</button>
+  <button onclick="nextReason()">Next Reason ❤️</button>
+</section>
+
+<section>
+  <div class="final">
+    <div class="heart">❤️</div>
+
+    <h2>My Forever Person</h2>
+
+    <p>
+      And if I had to choose one reason above all the others...
+    </p>
+
+    <h2 style="margin-top:25px">
+      I love you because you're YOU.
+    </h2>
+
+    <p>
+      There will never be another Lesanne.
+      And there will never be another person who could
+      take your place in my heart.
+    </p>
+
+    <br>
+
+    <h2>Happy 6 Months, My Baby ❤️</h2>
+
+    <p>Here's to our story, and everything still to come.</p>
+  </div>
+</section>
+
+<footer>
+  Made with endless love for Lesanne ❤️<br>
+  179 days and counting...
+</footer>
+
+<script>
+
+const reasons = [
+"I love your smile.",
+"I love the way you make me happy without trying.",
+"I love your beautiful eyes.",
+"I love the sound of your voice.",
+"I love the way you laugh.",
+"I love how beautiful you are.",
+"I love how you make ordinary days special.",
+"I love the way you look at me.",
+"I love your hugs.",
+"I love how safe I feel in your arms.",
+"I love your personality.",
+"I love your little habits.",
+"I love the way you say my name.",
+"I love how you make me smile on bad days.",
+"I love your kindness.",
+"I love your heart.",
+"I love how you care about people.",
+"I love how you make me feel wanted.",
+"I love your random conversations.",
+"I love hearing about your day.",
+"I love how you make me laugh.",
+"I love your little attitude.",
+"I love your beautiful face.",
+"I love how excited you get about things.",
+"I love your silly side.",
+"I love your playful personality.",
+"I love the way you hold my hand.",
+"I love your kisses.",
+"I love waking up knowing I have you.",
+"I love knowing you're mine.",
+"I love how you brighten my world.",
+"I love your patience.",
+"I love your strength.",
+"I love how you keep going.",
+"I love how you make me feel appreciated.",
+"I love your facial expressions.",
+"I love seeing you happy.",
+"I love your sense of humour.",
+"I love how you understand me.",
+"I love how you listen.",
+"I love how special you make me feel.",
+"I love your beautiful soul.",
+"I love how you make me want to improve.",
+"I love how comfortable I am around you.",
+"I love being myself with you.",
+"I love your cuddles.",
+"I love the way you lean on me.",
+"I love your good morning messages.",
+"I love your goodnight messages.",
+"I love missing you when you're away.",
+"I love the little things you do.",
+"I love how you give me butterflies.",
+"I love your confidence.",
+"I love how beautiful you look naturally.",
+"I love your natural beauty.",
+"I love your style.",
+"I love your taste in things.",
+"I love your opinions.",
+"I love how you challenge me.",
+"I love being silly with you.",
+"I love our inside jokes.",
+"I love our memories.",
+"I love every moment with you.",
+"I love how time flies with you.",
+"I love how comfortable silence feels with you.",
+"I love how you make distance worth it.",
+"I love how one message changes my mood.",
+"I love seeing your name on my phone.",
+"I love how lucky you make me feel.",
+"I love your little surprises.",
+"I love your caring nature.",
+"I love how much you care.",
+"I love how much you mean to me.",
+"I love how you make my heart feel full.",
+"I love your smile over little things.",
+"I love your excitement.",
+"I love your determination.",
+"I love how you stand up for yourself.",
+"I love your honesty.",
+"I love how understood you make me feel.",
+"I love the peace you bring me.",
+"I love how you feel like home.",
+"I love fitting into your arms.",
+"I love your sleepy face.",
+"I love your morning voice.",
+"I love your random moods.",
+"I love your stubbornness.",
+"I love your little tantrums.",
+"I love how unexpectedly funny you are.",
+"I love how you turn bad days around.",
+"I love your beautiful mind.",
+"I love how you think.",
+"I love your dreams.",
+"I love your ambitions.",
+"I love watching you grow.",
+"I love supporting you.",
+"I love being someone you can count on.",
+"I love making you happy.",
+"I love seeing you smile because of me.",
+"I love how important you make me feel.",
+"I love calling you my girlfriend.",
+"I love being yours.",
+"I love having you in my life.",
+"I love how you make my heart race.",
+"I love your warmth.",
+"I love your tenderness.",
+"I love your affection.",
+"I love how you express love.",
+"I love how you make little moments memorable.",
+"I love our endless conversations.",
+"I love talking about anything with you.",
+"I love laughing about nothing with you.",
+"I love how you help me forget my worries.",
+"I love how you brighten my mornings.",
+"I love how you improve my evenings.",
+"I love being close to you.",
+"I love every picture of you.",
+"I love taking pictures with you.",
+"I love looking at your pictures when I miss you.",
+"I love your beauty inside and out.",
+"I love how lucky I feel.",
+"I love that you're not perfect.",
+"I love your imperfections.",
+"I love every version of you.",
+"I love you when you're happy.",
+"I love you when you're sad.",
+"I love you when you're quiet.",
+"I love you when you're talkative.",
+"I love your playful side.",
+"I love your serious side.",
+"I love you on your good days.",
+"I love you on difficult days.",
+"I love wanting to protect your happiness.",
+"I love holding you close.",
+"I love imagining our future.",
+"I love thinking about our future home.",
+"I love imagining our adventures.",
+"I love the thought of growing old with you.",
+"I love the memories we'll still make.",
+"I love how beautiful forever sounds with you.",
+"I love wanting you beside me.",
+"I love sharing my news with you.",
+"I love thinking about you throughout the day.",
+"I love choosing you every day.",
+"I love still wanting you after difficult days.",
+"I love learning and growing together.",
+"I love what we're building.",
+"I love wanting to make things work.",
+"I love that you're worth the effort.",
+"I love your hugs after a long day.",
+"I love the happiness you bring me.",
+"I love missing you after saying goodbye.",
+"I love appreciating little things because of you.",
+"I love how you remind me what love feels like.",
+"I love looking forward to tomorrow with you.",
+"I love looking forward to seeing you.",
+"I love every second beside you.",
+"I love the bond we're building.",
+"I love our memories.",
+"I love our future memories.",
+"I love everything we still have to experience.",
+"I love how special our relationship is.",
+"I love that you're my favourite person.",
+"I love how complete you make me feel.",
+"I love learning new things about you.",
+"I love discovering more about you.",
+"I love believing in our future.",
+"I love getting to love you.",
+"I love getting to choose you.",
+"I love standing beside you.",
+"I love being part of your life.",
+"I love wanting to make you happy.",
+"I love wanting to come home to you.",
+"I love wanting to build a future with you.",
+"I love you for who you are.",
+"I love that I find new reasons to fall for you.",
+"I love that you're Lesanne.",
+"I love your beautiful heart.",
+"I love that every day brings another reason to love you.",
+"I love you because there will never be another you."
+];
+
+let current = 0;
+
+function showReason() {
+  document.getElementById("reason").textContent =
+    reasons[current];
+
+  document.getElementById("counter").textContent =
+    "Reason " + (current + 1) + " of " + reasons.length;
+
+  document.getElementById("progress").style.width =
+    ((current + 1) / reasons.length * 100) + "%";
+}
+
+function nextReason() {
+  if (current < reasons.length - 1) {
+    current++;
+  } else {
+    current = 0;
+  }
+
+  showReason();
+}
+
+function previousReason() {
+  if (current > 0) {
+    current--;
+    showReason();
+  }
+}
+
+showReason();
+
+// Floating hearts
+setInterval(() => {
+  const heart = document.createElement("div");
+
+  heart.className = "floating";
+  heart.innerHTML = "❤️";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  heart.style.animationDuration = (6 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 11000);
+
+}, 900);
+
+</script>
+
+</body>
+</html>
